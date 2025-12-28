@@ -1,0 +1,23 @@
+{
+    "mcpServers": {
+        "filesystem": {
+            "command": "npx",
+            "args": [
+                "-y",
+                "@modelcontextprotocol/server-filesystem",
+                "."
+            ]
+        },
+
+        "research": {
+            "command": "/home/oem/miniconda3/envs/DLAI_MCP/bin/python",
+            "args": ["research_server.py"]
+        },
+
+        "fetch": {
+            "command": "mcp-server-fetch",
+            "args": []
+        }
+    }
+}
+
